@@ -15,7 +15,7 @@ internal tank (default 1000 mB). The item continues on the belt, unenchanted.
 It also absorbs experience from two other sources:
 
 - **Experience Orbs** that fall onto it
-- **Players standing on top of it** — their level drains away into the tank
+- **Players standing on top of it** - their level drains away into the tank
 
 Curses are removed like any other enchantment but are worth nothing.
 
@@ -32,7 +32,7 @@ Applies one configured enchantment to items passing below, paying in Liquid Expe
 ### Enchanting Guide
 
 The Guide holds the target enchantment. Configure it by right-clicking it in hand, or by right-clicking a
-placed Blaze Enchanter — both open the same screen. To take the Guide back out, sneak + right-click the machine
+placed Blaze Enchanter - both open the same screen. To take the Guide back out, sneak + right-click the machine
 with a Wrench. Right-clicking with a different Guide swaps it.
 
 ### What it can and cannot do
@@ -40,7 +40,7 @@ with a Wrench. Right-clicking with a different Guide swaps it.
 | | |
 |---|---|
 | Enchants ordinary items | yes |
-| Enchants books | no — use the Printer to duplicate books instead |
+| Enchants books | no - use the Printer to duplicate books instead |
 | Adds an enchantment incompatible with one already present | no |
 | Upgrades an existing enchantment to a higher level | yes, if the Guide's level is higher |
 
@@ -58,7 +58,7 @@ level is 1 (Mending, Silk Touch, …) are never extended.
 Experience or Ink depending on what is being copied.
 
 Right-click the Printer with the item you want to duplicate to set it as the **copy target**. Right-click with
-an empty hand to take it back out. There is no visual for the target on the block itself — check with
+an empty hand to take it back out. There is no visual for the target on the block itself - check with
 Engineer's Goggles, or read it out with a Display Link.
 
 | Copy target | Material on the belt | Fluid |
@@ -71,7 +71,7 @@ Engineer's Goggles, or read it out with a Display Link.
 | Ancient Tome (Quark) | Book | Liquid Experience |
 
 The cost of copying an enchanted book scales with the enchantments on it. If that cost exceeds
-`copierTankCapacity`, the goggles overlay reads **Too Expensive!** and the job will never run — raise the tank
+`copierTankCapacity`, the goggles overlay reads **Too Expensive!** and the job will never run - raise the tank
 capacity rather than the fluid supply.
 
 ---
@@ -82,7 +82,7 @@ capacity rather than the fluid supply.
 |---|---|---|
 | **Liquid Experience** | 1 mB = 1 XP | Disenchanter, furnace output, Crushing Wheel and Deployer kills, Item Drain with a Bottle o' Enchanting |
 | **Liquid Hyper Experience** | 1 mB = 10 XP | Mixing recipe, Bottle O' Hyper Enchanting |
-| **Ink** | — | Mixing black dye, wither roses or ink sacs with water |
+| **Ink** | - | Mixing black dye, wither roses or ink sacs with water |
 
 Both experience fluids can be bottled by a Spout, drained by an Item Drain, and used by a Spout or a Deployer
 to repair **Mending** gear directly.
@@ -96,9 +96,9 @@ absorbs it directly.
 
 ## Experience Rotor
 
-Not a machine — a **Mixing catalyst**. Put it in a Basin under a Mechanical Mixer together with another mod's
+Not a machine - a **Mixing catalyst**. Put it in a Basin under a Mechanical Mixer together with another mod's
 experience fluid and it converts that fluid into Liquid Experience. It is never consumed.
 
 Supported: Cyclic, EnderIO, Industrial Foregoing, Mob Grinding Utils, PneumaticCraft, Reliquary, Sophisticated
-Core and Thermal. Each recipe only exists when the corresponding mod is installed — without any of them the
+Core and Thermal. Each recipe only exists when the corresponding mod is installed - without any of them the
 Rotor is craftable but has no recipes.

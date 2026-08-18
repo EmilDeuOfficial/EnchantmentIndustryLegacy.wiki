@@ -2,7 +2,7 @@
 
 **This mod registers no commands.**
 
-There is nothing to enable, disable or reload from chat — every machine is a block you place and operate in
+There is nothing to enable, disable or reload from chat - every machine is a block you place and operate in
 world, and every setting lives in the server config.
 
 ---
@@ -11,7 +11,7 @@ world, and every setting lives in the server config.
 
 | Command | Permission Level | Description |
 |---|---|---|
-| — | — | none registered |
+| - | - | none registered |
 
 ---
 
@@ -36,7 +36,7 @@ For use with `/give`, `/setblock` and datapacks:
 |---|---|
 | `create_enchantment_industry_legacy:disenchanter` | block + item |
 | `create_enchantment_industry_legacy:printer` | block + item |
-| `create_enchantment_industry_legacy:blaze_enchanter` | block only — made from a Blaze Burner, not craftable |
+| `create_enchantment_industry_legacy:blaze_enchanter` | block only - made from a Blaze Burner, not craftable |
 | `create_enchantment_industry_legacy:enchanting_guide` | item |
 | `create_enchantment_industry_legacy:hyper_experience_bottle` | item |
 | `create_enchantment_industry_legacy:experience_rotor` | item |

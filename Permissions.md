@@ -11,7 +11,7 @@ This mod registers **no commands and no permission nodes**. There is nothing to 
 | Placing and using every machine | 0 | anyone who can build |
 | Crafting every item | 0 | anyone |
 | Editing the server config in game | 2 (OP) | Create's config screen only exposes server values to operators |
-| Editing the config file on disk | — | server file access |
+| Editing the config file on disk | - | server file access |
 
 Permission levels: 0 = everyone, 1 = moderator, 2 = OP, 3 = OP+, 4 = server owner.
 
@@ -21,12 +21,12 @@ Permission levels: 0 = everyone, 1 = moderator, 2 = OP, 3 = OP+, 4 = server owne
 
 Since the machines are ordinary blocks, use whatever already governs block placement and interaction:
 
-- **Claim and region mods** (FTB Chunks, Open Parties and Claims, …) — a player who cannot interact with blocks
+- **Claim and region mods** (FTB Chunks, Open Parties and Claims, …) - a player who cannot interact with blocks
   in a claim cannot use the machines there either.
-- **Removing content entirely** — a datapack that removes the crafting recipes stops players from obtaining the
+- **Removing content entirely** - a datapack that removes the crafting recipes stops players from obtaining the
   machines. The Blaze Enchanter has no recipe at all; it is made by right-clicking a Blaze Burner with an
   Enchanting Guide while sneaking, which cannot be disabled by recipe removal.
-- **Config caps** — `enchantmentLevelCaps` and `maxHyperEnchantingLevelExtension` bound what players can reach
+- **Config caps** - `enchantmentLevelCaps` and `maxHyperEnchantingLevelExtension` bound what players can reach
   regardless of permissions. See [Configuration](Configuration).
 
 ---

@@ -8,7 +8,7 @@
 to start with both installed and shows a message explaining why.
 
 They are the same mod with different feature sets, carrying the same machines under different ids. Their
-enhanced-experience systems do not interoperate either — Hyper Experience here, Super Experience there — so
+enhanced-experience systems do not interoperate either - Hyper Experience here, Super Experience there - so
 running both would only give you two of everything. Pick one.
 
 ---
@@ -24,7 +24,7 @@ base.
 
 ---
 
-### The Printer doesn't seem to take my book — nothing happens?
+### The Printer doesn't seem to take my book - nothing happens?
 
 It probably did take it. The Printer has **no visual** for its copy target; the block looks identical whether
 it holds a book or not. Confirm with Engineer's Goggles, or point a Display Link at it and choose **Copy
@@ -35,7 +35,7 @@ creative never consumes it, which makes it look even more like nothing happened.
 
 ---
 
-### The goggles say "Too Expensive!" — how do I fix it?
+### The goggles say "Too Expensive!" - how do I fix it?
 
 The cost of copying that book is higher than `copierTankCapacity`. Supplying more fluid does not help; the
 whole job must fit in the tank at once.
@@ -47,7 +47,7 @@ Raise `copierTankCapacity` in the server config (default 4000, requires a server
 
 ### Why won't the Blaze Enchanter enchant my book?
 
-By design — the Blaze Enchanter refuses books. Use the **Printer** to duplicate an enchanted book you already
+By design - the Blaze Enchanter refuses books. Use the **Printer** to duplicate an enchanted book you already
 have.
 
 It also refuses to add an enchantment that conflicts with one already on the item, and Apotheosis tomes are
@@ -112,8 +112,8 @@ Nuggets on kills.
 
 ### I edited the config and nothing changed.
 
-Most values apply on the next machine tick. The three tank capacities — `disenchanterTankCapacity`,
-`copierTankCapacity` and `blazeEnchanterTankCapacity` — are marked `RequiresRestart.SERVER` and need a restart.
+Most values apply on the next machine tick. The three tank capacities - `disenchanterTankCapacity`,
+`copierTankCapacity` and `blazeEnchanterTankCapacity` - are marked `RequiresRestart.SERVER` and need a restart.
 
 If the file fails to load entirely, check `enchantmentLevelCaps`: every entry must contain a `=`, otherwise the
 validator rejects it.

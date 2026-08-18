@@ -141,7 +141,7 @@ Multipliers on the cost of copying an enchanted book, for Liquid Experience and 
 respectively. The base cost is derived from the enchantments on the book, so a Mending book is cheap and a
 fully-enchanted one is not.
 
-Remember `copierTankCapacity` is the ceiling — a coefficient that pushes a common book past it makes that book
+Remember `copierTankCapacity` is the ceiling - a coefficient that pushes a common book past it makes that book
 uncopyable rather than expensive.
 
 ---

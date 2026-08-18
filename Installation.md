@@ -52,7 +52,7 @@ On first launch the mod writes `config/create\\\\\\\_enchantment\\\\\\\_industry
 
 ### 7\. Verify
 
-Open the creative menu — there is a tab called **Create: Enchantment Industry Legacy** with the Disenchanter,
+Open the creative menu - there is a tab called **Create: Enchantment Industry Legacy** with the Disenchanter,
 Printer, Enchanting Guide, Bottle O' Hyper Enchanting, Experience Rotor and Ink Bucket.
 
 \---
@@ -60,7 +60,7 @@ Printer, Enchanting Guide, Bottle O' Hyper Enchanting, Experience Rotor and Ink 
 ## First use
 
 Craft a Disenchanter, place it one block above a Create belt, and send an enchanted item along that belt. The
-enchantments are stripped off and stored inside the machine as Liquid Experience — attach a pipe and pump to
+enchantments are stripped off and stored inside the machine as Liquid Experience - attach a pipe and pump to
 move it into a tank.
 
 Hold Engineer's Goggles to see the fill level and the machine's current state.
@@ -79,7 +79,7 @@ Your config and your existing builds are preserved across updates.
 
 ## Uninstalling
 
-1. Break every machine first — a broken machine drops its stored experience as orbs, and its copy target or
+1. Break every machine first - a broken machine drops its stored experience as orbs, and its copy target or
 Enchanting Guide as items. Removing the mod without doing this loses them.
 2. Stop the game or server
 3. Delete the JAR from `mods/`
